@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "titulo": "Registro y Entrega de Brazaletes",
+    "ponente": "Comité Organizador",
+    "horario": "07:30 - 09:00",
+    "lugar": "Laboratorio de Prototipos (Facultad de Ingeniería)",
+    "descripcion": "Solo en este horario se entrega brazalete de refrigerio. Es necesario para participar en las actividades.",
+    "categoria": "Logística"
+  },
+  {
+    "id": 2,
+    "titulo": "Montaje de Proyectos",
+    "ponente": "Grupos de estudiantes y Docentes encargados",
+    "horario": "07:00 - 10:00",
+    "lugar": "Mesas asignadas según área",
+    "descripcion": "Todos los grupos se comunican con los docentes para conocer su mesa. El montaje inicia a las 7:00 AM. El comité inicia evaluación a las 10:00 AM.",
+    "categoria": "Logística"
+  },
+  {
+    "id": 3,
+    "titulo": "Concursos de Electrónica y Sistemas",
+    "ponente": "Ing. David Ventura, Ing. Pablo López",
+    "horario": "08:00 - 10:00",
+    "lugar": "Área verde entre edificio G y Laboratorio de prototipos",
+    "descripcion": "Competencias activas: 1. Siguelineas transistorizado (2do sem). 2. Siguelineas Digital (4to Sem). 3. Dinobatalla (4to sem).",
+    "categoria": "Competencia"
+  },
+  {
+    "id": 4,
+    "titulo": "Concurso de Puentes (Civil)",
+    "ponente": "Ing. Mario Alvarado, Ing. Francisco Pérez, Ing. Osman Alonzo",
+    "horario": "08:00 - 10:00",
+    "lugar": "Pasillo frente a prototipos",
+    "descripcion": "Concurso de puentes: evaluación de peso y falla de puentes. Mantenerse frente a prototipos.",
+    "categoria": "Competencia"
+  },
+  {
+    "id": 5,
+    "titulo": "Refrigerio",
+    "ponente": "Staff CITEIN",
+    "horario": "10:00 - 10:30",
+    "lugar": "Laboratorio de Prototipos",
+    "descripcion": "Tiempo de descanso y refrigerio para participantes con brazalete.",
+    "categoria": "Descanso"
+  },
+  {
+    "id": 6,
+    "titulo": "Evaluación y Presentación de Proyectos",
+    "ponente": "Ing. Rony Mérida, Ing. Erick Mérida, Ing. Roberto de Paz, Ing. Manuel García",
+    "horario": "10:30 - 12:00",
+    "lugar": "Edificio I (Capilla), Lab. Prototipos, Plaza Salesiana",
+    "descripcion": "Inicio de evaluación por comités. Incluye: Proyectos de área común, área profesional (Civil, Electrónica, Industrial, Sistemas) y Fin de carrera.",
+    "categoria": "Exposición"
+  },
+  {
+    "id": 7,
+    "titulo": "Premiación de Concursos y Clausura",
+    "ponente": "Staff CITEIN y Patrocinadores (UNITRONIC)",
+    "horario": "12:00 - 13:00",
+    "lugar": "Edificio I (Capilla)",
+    "descripcion": "Acto de premiación de concursos y competencias. Entrega de premios UNITRONIC y cierre del evento.",
+    "categoria": "Ceremonia"
+  }
+]
